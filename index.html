@@ -1,0 +1,652 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Udaipur Cabs | Rajasthan Taxi Service | Cab Booking Udaipur&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&amp;family=Montserrat:wght@700;800;900&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* (same CSS as before) */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>* { margin: 0; padding: 0; box-sizing: border-box; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>:root { --primary: #DC143C; --primary-dark: #B22222; --secondary: #FF8C00; --accent: #FFD700; --dark: #333333; --light: #FFFFFF; --gray: #F5F5F5; --gray-dark: #666666; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body { font-family: 'Poppins', sans-serif; color: var(--dark); line-height: 1.6; overflow-x: hidden; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 15px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.top-header { background: var(--dark); color: white; padding: 10px 0; font-size: 0.9rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.top-header .container { display: flex; justify-content: space-between; align-items: center; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.contact-info { display: flex; gap: 30px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.contact-info div { display: flex; align-items: center; gap: 8px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.contact-info i { color: var(--accent); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.social-icons { display: flex; gap: 15px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.social-icons a { color: white; font-size: 1.1rem; transition: color 0.3s; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.social-icons a:hover { color: var(--accent); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.main-header { background: var(--light); box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.header-content { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo { display: flex; align-items: center; gap: 15px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo img { height: 60px; width: auto; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo-text h1 { font-family: 'Montserrat', sans-serif; font-size: 2rem; color: var(--primary); font-weight: 900; line-height: 1; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo-text p { font-size: 0.9rem; color: var(--gray-dark); font-weight: 500; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.main-nav ul { display: flex; list-style: none; gap: 30px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.main-nav a { text-decoration: none; color: var(--dark); font-weight: 600; font-size: 1.1rem; transition: color 0.3s; padding: 5px 0; position: relative; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.main-nav a:hover { color: var(--primary); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.main-nav a.active { color: var(--primary); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.main-nav a.active:after { content: ''; position: absolute; bottom: -5px; left: 0; width: 100%; height: 3px; background: var(--primary); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.mobile-menu-btn { display: none; font-size: 1.5rem; color: var(--primary); cursor: pointer; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.hero { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1524307875964-4c93d5c97229?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=1920&amp;q=80'); background-size: cover; background-position: center; color: white; padding: 120px 0 80px; text-align: center; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.hero h1 { font-size: 3.5rem; font-weight: 900; margin-bottom: 20px; font-family: 'Montserrat', sans-serif; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.hero p { font-size: 1.3rem; margin-bottom: 40px; max-width: 800px; margin-left: auto; margin-right: auto; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.cta-buttons { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn { padding: 15px 35px; border-radius: 5px; font-weight: 600; font-size: 1.1rem; cursor: pointer; transition: all 0.3s; border: none; display: inline-flex; align-items: center; gap: 10px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-primary { background: var(--primary); color: white; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-primary:hover { background: var(--primary-dark); transform: translateY(-3px); box-shadow: 0 10px 20px rgba(220, 20, 60, 0.3); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-secondary { background: var(--secondary); color: white; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-secondary:hover { background: #FF7F00; transform: translateY(-3px); box-shadow: 0 10px 20px rgba(255, 140, 0, 0.3); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.booking-form { background: white; border-radius: 10px; padding: 30px; margin-top: 50px; box-shadow: 0 15px 40px rgba(0,0,0,0.2); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.form-title { text-align: center; margin-bottom: 30px; color: var(--primary); font-size: 2rem; font-weight: 700; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.form-group { margin-bottom: 15px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.form-group label { display: block; margin-bottom: 8px; font-weight: 600; color: var(--dark); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.form-control { width: 100%; padding: 12px 15px; border: 2px solid #ddd; border-radius: 5px; font-size: 1rem; transition: border-color 0.3s; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.form-control:focus { border-color: var(--primary); outline: none; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.form-submit { text-align: center; margin-top: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.form-submit .btn { padding: 15px 50px; font-size: 1.2rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.services { padding: 100px 0; background: var(--gray); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.section-title { text-align: center; margin-bottom: 60px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.section-title h2 { font-size: 2.8rem; color: var(--primary); font-weight: 800; margin-bottom: 15px; font-family: 'Montserrat', sans-serif; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.section-title p { font-size: 1.2rem; color: var(--gray-dark); max-width: 700px; margin: 0 auto; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.service-card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: transform 0.3s; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.service-card:hover { transform: translateY(-10px); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.service-icon { height: 80px; background: var(--primary); display: flex; align-items: center; justify-content: center; color: white; font-size: 2.5rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.service-content { padding: 25px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.service-content h3 { font-size: 1.5rem; margin-bottom: 15px; color: var(--dark); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.service-content p { color: var(--gray-dark); margin-bottom: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.service-price { font-size: 1.8rem; font-weight: 700; color: var(--primary); margin-bottom: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.popular-routes { padding: 100px 0; background: white; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.routes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.route-card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); border: 1px solid #eee; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.route-header { background: var(--primary); color: white; padding: 20px; text-align: center; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.route-header h3 { font-size: 1.5rem; font-weight: 600; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.route-content { padding: 25px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.route-details { margin-bottom: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.route-details p { margin-bottom: 10px; display: flex; justify-content: space-between; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.route-details strong { color: var(--primary); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.route-price { font-size: 2rem; font-weight: 700; color: var(--primary); text-align: center; margin-bottom: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.route-note { font-size: 0.9rem; color: var(--gray-dark); text-align: center; margin-bottom: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.cab-types { padding: 100px 0; background: var(--gray); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.cabs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.cab-card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.cab-image { width: 100%; height: 200px; object-fit: cover; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.cab-content { padding: 25px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.cab-content h3 { font-size: 1.5rem; margin-bottom: 15px; color: var(--dark); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.cab-features { display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.cab-features span { display: flex; align-items: center; gap: 5px; color: var(--gray-dark); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.cab-features i { color: var(--primary); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.cab-pricing { margin-bottom: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.price-row { display: flex; justify-content: space-between; margin-bottom: 10px; padding-bottom: 10px; border-bottom: 1px solid #eee; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.testimonials { padding: 100px 0; background: white; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.testimonial-slider { max-width: 800px; margin: 50px auto 0; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.testimonial-card { background: var(--gray); border-radius: 10px; padding: 40px; text-align: center; border-left: 5px solid var(--primary); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.testimonial-text { font-size: 1.2rem; font-style: italic; color: var(--dark); margin-bottom: 30px; line-height: 1.8; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.testimonial-author { display: flex; align-items: center; justify-content: center; gap: 15px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.author-avatar { width: 60px; height: 60px; border-radius: 50%; object-fit: cover; border: 3px solid var(--primary); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.author-info h4 { font-size: 1.3rem; color: var(--primary); margin-bottom: 5px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.author-info p { color: var(--gray-dark); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>footer { background: var(--dark); color: white; padding: 80px 0 30px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; margin-bottom: 50px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer-column h3 { font-size: 1.5rem; margin-bottom: 25px; color: var(--accent); position: relative; padding-bottom: 10px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer-column h3:after { content: ''; position: absolute; bottom: 0; left: 0; width: 50px; height: 3px; background: var(--primary); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer-column p { margin-bottom: 20px; opacity: 0.9; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer-links { list-style: none; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer-links li { margin-bottom: 12px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer-links a { color: white; text-decoration: none; opacity: 0.9; transition: opacity 0.3s; display: flex; align-items: center; gap: 10px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer-links a:hover { opacity: 1; color: var(--accent); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.contact-list { list-style: none; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.contact-list li { margin-bottom: 15px; display: flex; align-items: center; gap: 15px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.contact-list i { color: var(--accent); font-size: 1.2rem; width: 25px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.social-links { display: flex; gap: 15px; margin-top: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.social-links a { display: inline-flex; align-items: center; justify-content: center; width: 45px; height: 45px; background: rgba(255,255,255,0.1); border-radius: 50%; color: white; font-size: 1.2rem; transition: all 0.3s; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.social-links a:hover { background: var(--primary); transform: translateY(-3px); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.copyright { text-align: center; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); opacity: 0.7; font-size: 0.9rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.whatsapp-float { position: fixed; bottom: 30px; right: 30px; width: 70px; height: 70px; background: #25D366; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3); z-index: 100; transition: all 0.3s; text-decoration: none; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 15px 30px rgba(37, 211, 102, 0.4); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 1200px) { .hero h1 { font-size: 3rem; } .container { padding: 0 20px; } }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 992px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.main-nav ul { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: white; flex-direction: column; padding: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.main-nav ul.active { display: flex; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.mobile-menu-btn { display: block; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.top-header .container { flex-direction: column; gap: 10px; text-align: center; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.contact-info { flex-direction: column; gap: 10px; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.hero { padding: 100px 0 60px; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.hero h1 { font-size: 2.5rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 768px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.hero h1 { font-size: 2.2rem; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.hero p { font-size: 1.1rem; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.cta-buttons { flex-direction: column; align-items: center; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.btn { width: 100%; max-width: 300px; justify-content: center; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.section-title h2 { font-size: 2.2rem; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.form-grid { grid-template-columns: 1fr; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.services-grid, .routes-grid, .cabs-grid { grid-template-columns: 1fr; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.header-content { flex-direction: column; gap: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.logo { flex-direction: column; text-align: center; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 576px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.hero h1 { font-size: 1.8rem; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.booking-form { padding: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.service-content, .route-content, .cab-content { padding: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.footer-content { grid-template-columns: 1fr; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.whatsapp-float { width: 60px; height: 60px; font-size: 2rem; bottom: 20px; right: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.price-table { width: 100%; border-collapse: collapse; margin: 20px 0; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.price-table th, .price-table td { padding: 12px 15px; border: 1px solid #ddd; text-align: left; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.price-table th { background: var(--primary); color: white; font-weight: 600; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.price-table tr:nth-child(even) { background: #f9f9f9; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.highlight { background: #fff8e1 !important; font-weight: 600; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.discount-badge { background: var(--secondary); color: white; padding: 5px 10px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; margin-left: 10px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.featured { border: 2px solid var(--primary); position: relative; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.featured-badge { position: absolute; top: -10px; right: 20px; background: var(--primary); color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.9rem; font-weight: 600; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- WhatsApp Float --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;a href="https://wa.me/918302818336" class="whatsapp-float" target="_blank"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;i class="fab fa-whatsapp"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/a&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Top Header --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="top-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="contact-info"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fas fa-phone-alt"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span&gt;Call: +91 8302818336&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fas fa-envelope"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span&gt;Email: rzay000@gmail.com&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fas fa-clock"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span&gt;24/7 Available&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="social-icons"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#"&gt;&lt;i class="fab fa-facebook-f"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#"&gt;&lt;i class="fab fa-twitter"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#"&gt;&lt;i class="fab fa-instagram"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#"&gt;&lt;i class="fab fa-youtube"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Main Header --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header class="main-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="header-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="logo"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="logo-img"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div style="width: 60px; height: 60px; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: bold; border-radius: 5px;"&gt;UC&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="logo-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h1&gt;Udaipur Cabs&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p&gt;Rajasthan's Trusted Taxi Service&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;nav class="main-nav"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="mobile-menu-btn" id="mobileMenuBtn"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fas fa-bars"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul id="mainNav"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#home" class="active"&gt;Home&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#services"&gt;Services&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#routes"&gt;Routes&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#cabs"&gt;Cabs&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#testimonials"&gt;Testimonials&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#contact"&gt;Contact&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Hero Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="hero" id="home"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h1&gt;Premium Cab Services Across Rajasthan&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;Reliable, comfortable, and affordable taxi services in Udaipur and across Rajasthan. Book your cab online for airport transfers, city tours, and outstation trips.&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="cta-buttons"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="btn btn-primary" onclick="scrollToBooking()"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fas fa-taxi"&gt;&lt;/i&gt; Book Cab Now</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="btn btn-secondary" onclick="callUs()"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fas fa-phone-alt"&gt;&lt;/i&gt; Call: +91 8302818336</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Booking Form --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="booking-form" id="bookingForm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="form-title"&gt;Book Your Cab Instantly&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- UPDATED FORM: keeps same ids for JS but adds `name` attrs and uses client POST to worker --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;form id="bookingFormElement" method="POST"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="form-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label for="pickup"&gt;&lt;i class="fas fa-map-marker-alt"&gt;&lt;/i&gt; Pickup Location&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="text" id="pickup" name="pickup" class="form-control" placeholder="Enter pickup address" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label for="drop"&gt;&lt;i class="fas fa-map-marker"&gt;&lt;/i&gt; Drop Location&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="text" id="drop" name="drop" class="form-control" placeholder="Enter destination" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label for="date"&gt;&lt;i class="fas fa-calendar"&gt;&lt;/i&gt; Pickup Date&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="date" id="date" name="date" class="form-control" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label for="time"&gt;&lt;i class="fas fa-clock"&gt;&lt;/i&gt; Pickup Time&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="time" id="time" name="time" class="form-control" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label for="carType"&gt;&lt;i class="fas fa-car"&gt;&lt;/i&gt; Car Type&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;select id="carType" name="carType" class="form-control" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option value=""&gt;Select Car Type&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option value="hatchback"&gt;Hatchback (Swift, Indica)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option value="sedan"&gt;Sedan (Etios, Dzire)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option value="suv"&gt;SUV (Innova, Xylo)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option value="luxury"&gt;Luxury Car&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option value="tempo"&gt;Tempo Traveller&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label for="name"&gt;&lt;i class="fas fa-user"&gt;&lt;/i&gt; Your Name&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="text" id="name" name="name" class="form-control" placeholder="Enter your name" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label for="phone"&gt;&lt;i class="fas fa-phone"&gt;&lt;/i&gt; Phone Number&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="tel" id="phone" name="phone" class="form-control" placeholder="Enter phone number" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label for="email"&gt;&lt;i class="fas fa-envelope"&gt;&lt;/i&gt; Email Address&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="email" id="email" name="email" class="form-control" placeholder="Enter email address"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="form-submit"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button type="submit" class="btn btn-primary"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;i class="fas fa-paper-plane"&gt;&lt;/i&gt; Submit Booking Request</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Services Section (unchanged) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="services" id="services"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="section-title"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2&gt;Our Cab Services&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;We provide a wide range of taxi services to meet all your travel needs in Rajasthan&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="services-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="service-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="service-icon"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fas fa-plane"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="service-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3&gt;Airport Transfers&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p&gt;Reliable pickup and drop services to/from Udaipur Airport (Maharana Pratap Airport), Jaipur Airport, and other airports in Rajasthan.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="service-price"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Udaipur Airport: ₹599 Onwards</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button class="btn btn-primary" onclick="bookService('Airport Transfer')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Book Now</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- ... rest unchanged ... --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- (Other sections unchanged, footer etc.) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Popular Routes, Cab Types, Testimonials, Footer remain same as original (omitted here for brevity but included above in your original file) --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;footer id="contact"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="footer-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="footer-column"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3&gt;Udaipur Cabs&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p&gt;Your trusted partner for taxi services in Rajasthan. We provide reliable, safe, and comfortable cab services across the state.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="social-links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#"&gt;&lt;i class="fab fa-facebook-f"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#"&gt;&lt;i class="fab fa-twitter"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#"&gt;&lt;i class="fab fa-instagram"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#"&gt;&lt;i class="fab fa-youtube"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="footer-column"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3&gt;Quick Links&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul class="footer-links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#home"&gt;&lt;i class="fas fa-chevron-right"&gt;&lt;/i&gt; Home&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#services"&gt;&lt;i class="fas fa-chevron-right"&gt;&lt;/i&gt; Services&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#routes"&gt;&lt;i class="fas fa-chevron-right"&gt;&lt;/i&gt; Routes &amp; Pricing&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#cabs"&gt;&lt;i class="fas fa-chevron-right"&gt;&lt;/i&gt; Our Fleet&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#testimonials"&gt;&lt;i class="fas fa-chevron-right"&gt;&lt;/i&gt; Testimonials&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="footer-column"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3&gt;Popular Destinations&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul class="footer-links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#"&gt;&lt;i class="fas fa-map-marker-alt"&gt;&lt;/i&gt; Udaipur City Tour&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#"&gt;&lt;i class="fas fa-map-marker-alt"&gt;&lt;/i&gt; Jaipur Sightseeing&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#"&gt;&lt;i class="fas fa-map-marker-alt"&gt;&lt;/i&gt; Jodhpur Fort Visit&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#"&gt;&lt;i class="fas fa-map-marker-alt"&gt;&lt;/i&gt; Mount Abu Trip&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;a href="#"&gt;&lt;i class="fas fa-map-marker-alt"&gt;&lt;/i&gt; Ranakpur Temple Tour&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="footer-column"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3&gt;Contact Us&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul class="contact-list"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;i class="fas fa-map-marker-alt"&gt;&lt;/i&gt;&lt;span&gt;Udaipur, Rajasthan, India&lt;/span&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;i class="fas fa-phone-alt"&gt;&lt;/i&gt;&lt;span&gt;+91 8302818336&lt;/span&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;i class="fas fa-envelope"&gt;&lt;/i&gt;&lt;span&gt;rzay000@gmail.com&lt;/span&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;i class="fas fa-clock"&gt;&lt;/i&gt;&lt;span&gt;24/7 Available&lt;/span&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;i class="fab fa-whatsapp"&gt;&lt;/i&gt;&lt;span&gt;+91 8302818336 (WhatsApp)&lt;/span&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="copyright"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;&amp;copy; 2023 Udaipur Cabs. All Rights Reserved. | Designed for Rajasthan Tourism&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p style="margin-top: 10px;"&gt;Contact: +91 8302818336 | Email: rzay000@gmail.com&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Mobile Menu Toggle</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const mobileMenuBtn = document.getElementById('mobileMenuBtn');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const mainNav = document.getElementById('mainNav');</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>mobileMenuBtn.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>mainNav.classList.toggle('active');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Close menu when clicking outside</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.addEventListener('click', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!mobileMenuBtn.contains(e.target) &amp;&amp; !mainNav.contains(e.target)) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>mainNav.classList.remove('active');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Set minimum date to today</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const dateInput = document.getElementById('date');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const today = new Date().toISOString().split('T')[0];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>dateInput.min = today;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>dateInput.value = today;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Set default time to current time + 1 hour</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const timeInput = document.getElementById('time');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const now = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>now.setHours(now.getHours() + 1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const timeString = now.toTimeString().substring(0, 5);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>timeInput.value = timeString;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- UPDATED Booking Form Submission: sends data to Cloudflare Worker URL ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const WORKER_URL = 'https://send-mail.yuzuka869.workers.dev/'; // &lt;-- your worker URL</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('bookingFormElement').addEventListener('submit', async function(e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>e.preventDefault();</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const pickup = document.getElementById('pickup').value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const drop = document.getElementById('drop').value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const date = document.getElementById('date').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const time = document.getElementById('time').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const carType = document.getElementById('carType').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const name = document.getElementById('name').value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const phone = document.getElementById('phone').value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const email = document.getElementById('email').value.trim();</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Simple validation</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!pickup || !drop || !date || !time || !carType || !name || !phone) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>alert('Please fill all required fields');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Prepare form data to send to Worker</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const formData = new FormData();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>formData.append('pickup', pickup);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>formData.append('drop', drop);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>formData.append('date', date);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>formData.append('time', time);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>formData.append('carType', carType);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>formData.append('name', name);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>formData.append('phone', phone);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>formData.append('email', email);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Send to worker</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let sendSuccess = false;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const resp = await fetch(WORKER_URL, {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>method: 'POST',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>body: formData</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (resp.ok) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>sendSuccess = true;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>console.error('Worker response not ok', resp.status, await resp.text());</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} catch (err) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>console.error('Error sending to worker:', err);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (sendSuccess) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Show confirmation modal with details</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showBookingConfirmation({ pickup, drop, date, time, carType, name, phone, email });</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>alert('Booking failed to send. Please try again or call us at +91 8302818336');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function showBookingConfirmation(details) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const modal = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>modal.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); display: flex; align-items: center; justify-content: center; z-index: 2000;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div style="background: white; padding: 40px; border-radius: 10px; max-width: 500px; width: 90%; position: relative;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button onclick="this.parentElement.parentElement.remove()" style="position: absolute; top: 20px; right: 20px; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--primary);"&gt;×&lt;/button&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                        </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div style="text-align: center; margin-bottom: 20px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div style="width: 60px; height: 60px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 20px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;i class="fas fa-check"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h2 style="color: var(--primary); margin-bottom: 10px;"&gt;Booking Request Sent!&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p style="color: #666;"&gt;We've received your booking request&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                        </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div style="background: #f9f9f9; padding: 20px; border-radius: 8px; margin-bottom: 20px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h3 style="color: var(--dark); margin-bottom: 15px; font-size: 1.2rem;"&gt;Booking Details:&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p&gt;&lt;strong&gt;Route:&lt;/strong&gt; ${details.pickup} to ${details.drop}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p&gt;&lt;strong&gt;Date &amp; Time:&lt;/strong&gt; ${details.date} at ${details.time}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p&gt;&lt;strong&gt;Vehicle:&lt;/strong&gt; ${details.carType}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p&gt;&lt;strong&gt;Name:&lt;/strong&gt; ${details.name}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p&gt;&lt;strong&gt;Phone:&lt;/strong&gt; ${details.phone}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>${details.email ? `&lt;p&gt;&lt;strong&gt;Email:&lt;/strong&gt; ${details.email}&lt;/p&gt;` : ''}</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                        </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div style="background: #fff8e1; padding: 15px; border-radius: 8px; margin-bottom: 20px; border-left: 4px solid var(--secondary);"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p style="margin: 0; color: #333;"&gt;&lt;i class="fas fa-info-circle" style="color: var(--secondary);"&gt;&lt;/i&gt; Our team will contact you within 15 minutes to confirm your booking and provide exact pricing.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                        </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div style="text-align: center;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p style="color: #666; margin-bottom: 15px;"&gt;Need immediate assistance?&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;a href="tel:+918302818336" style="display: inline-block; background: var(--primary); color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: 600; margin-right: 10px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;i class="fas fa-phone-alt"&gt;&lt;/i&gt; Call Now</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;a href="https://wa.me/918302818336" target="_blank" style="display: inline-block; background: #25D366; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: 600;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;i class="fab fa-whatsapp"&gt;&lt;/i&gt; WhatsApp</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.body.appendChild(modal);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Clear form</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('bookingFormElement').reset();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>dateInput.value = today;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>timeInput.value = timeString;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function scrollToBooking() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('bookingForm').scrollIntoView({</p>
+<p class="p1"><span class="Apple-converted-space">                </span>behavior: 'smooth'</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function callUs() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>window.location.href = 'tel:+918302818336';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function bookService(serviceType) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const modal = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>modal.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); display: flex; align-items: center; justify-content: center; z-index: 2000;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div style="background: white; padding: 30px; border-radius: 10px; max-width: 500px; width: 90%; position: relative;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button onclick="this.parentElement.parentElement.remove()" style="position: absolute; top: 15px; right: 15px; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--primary);"&gt;×&lt;/button&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                        </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h2 style="color: var(--primary); margin-bottom: 20px; text-align: center;"&gt;Book ${serviceType}&lt;/h2&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                        </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div style="text-align: center; margin-bottom: 25px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p&gt;For booking ${serviceType}, please contact us directly:&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div style="font-size: 1.3rem; font-weight: 600; color: var(--dark); margin: 15px 0;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;i class="fas fa-phone-alt" style="color: var(--primary);"&gt;&lt;/i&gt; +91 8302818336</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p&gt;Or fill the booking form below:&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                        </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div style="text-align: center;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;button onclick="scrollToBooking(); this.parentElement.parentElement.parentElement.remove()" style="background: var(--primary); color: white; border: none; padding: 12px 30px; border-radius: 5px; font-weight: 600; cursor: pointer; font-size: 1.1rem;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;i class="fas fa-taxi"&gt;&lt;/i&gt; Go to Booking Form</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.body.appendChild(modal);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function bookRoute(routeName) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>bookService(`Route: ${routeName}`);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function bookCab(cabType) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>bookService(`${cabType} Cab`);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Smooth scrolling for navigation links</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.querySelectorAll('a[href^="#"]').forEach(anchor =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>anchor.addEventListener('click', function(e) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>e.preventDefault();</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>const targetId = this.getAttribute('href');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if(targetId === '#') return;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>const targetElement = document.querySelector(targetId);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if(targetElement) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>// Close mobile menu if open</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>mainNav.classList.remove('active');</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>window.scrollTo({</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>top: targetElement.offsetTop - 100,</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>behavior: 'smooth'</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Highlight active navigation</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.addEventListener('scroll', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const sections = document.querySelectorAll('section[id]');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const navLinks = document.querySelectorAll('.main-nav a');</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>let current = '';</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>sections.forEach(section =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const sectionTop = section.offsetTop;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const sectionHeight = section.clientHeight;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if(scrollY &gt;= (sectionTop - 150)) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>current = section.getAttribute('id');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>navLinks.forEach(link =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link.classList.remove('active');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if(link.getAttribute('href') === `#${current}`) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>link.classList.add('active');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Auto-populate popular routes</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const popularRoutes = {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'Udaipur City Palace': 'Udaipur',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'Lake Pichola': 'Udaipur',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'Jag Mandir': 'Udaipur',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'Sajjangarh Fort': 'Udaipur',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'Fateh Sagar Lake': 'Udaipur',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'Hawa Mahal': 'Jaipur',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'Amer Fort': 'Jaipur',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'City Palace Jaipur': 'Jaipur',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'Jantar Mantar': 'Jaipur',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'Mehrangarh Fort': 'Jodhpur',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'Jaswant Thada': 'Jodhpur',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'Umaid Bhawan': 'Jodhpur'</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// (existing focus handlers)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const pickupInput = document.getElementById('pickup');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const dropInput = document.getElementById('drop');</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>pickupInput.addEventListener('focus', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!pickupInput.value) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>pickupInput.placeholder = "Start typing (e.g., Udaipur, Jaipur...)";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>dropInput.addEventListener('focus', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!dropInput.value) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>dropInput.placeholder = "Start typing destination...";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Initialize with today's date and current time</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.onload = function() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Set car type to first option</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('carType').selectedIndex = 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
